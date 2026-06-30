@@ -124,4 +124,4 @@ with gr.Blocks(title="Nightreign RAG") as demo:
     )
 
 if __name__ == "__main__":
-    demo.launch(share=False, theme=gr.themes.Soft())
+    demo.launch(share=True, theme=gr.themes.Soft())
