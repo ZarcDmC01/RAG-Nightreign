@@ -1,0 +1,11 @@
+venv/
+chroma_db/
+wiki_data.json
+wiki_data_v2.json
+visited_urls.json
+visited_urls_v2.json
+.env
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
